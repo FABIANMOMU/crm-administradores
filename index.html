@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Prospección — Administradores de Fincas Zaragoza</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+  :root{--navy:#0a1833;--gold:#ffd700;--green:#2ecc71;--red:#e03d3d;--orange:#f4892f;--bg:#060e1f;--surface:#0f1f3d;--surface2:#162444;--text:#e8eaf0;--dim:#8a94aa;--border:rgba(255,215,0,0.12)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  nav{position:sticky;top:0;z-index:100;background:rgba(6,14,31,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 1.5rem;display:flex;align-items:center;gap:0;overflow-x:auto}
+  nav a{color:var(--dim);text-decoration:none;font-size:12px;font-family:'Syne',sans-serif;font-weight:600;padding:.9rem 1rem;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s}
+  nav a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+  .logo{color:var(--gold);font-size:13px;margin-right:auto;font-family:'Syne',sans-serif;font-weight:700}
+  .header{background:linear-gradient(135deg,var(--navy),#0d2048);border-bottom:1px solid var(--border);padding:3rem 2rem 2.5rem;text-align:center}
+  .header-tag{display:inline-block;background:rgba(255,215,0,0.1);color:var(--gold);border:1px solid rgba(255,215,0,0.3);font-size:11px;font-family:'Syne',sans-serif;font-weight:600;padding:3px 14px;border-radius:99px;letter-spacing:.08em;margin-bottom:1rem}
+  .header h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;margin-bottom:.4rem}
+  .header h1 span{color:var(--gold)}
+  .header p{color:var(--dim);font-size:.95rem}
+  .container{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+  section{padding:2.5rem 0;border-bottom:1px solid var(--border)}
+  .section-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:#fff;display:flex;align-items:center;gap:.6rem;margin-bottom:1.5rem}
+  .icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;background:rgba(255,215,0,0.12)}
+  .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:1.5rem}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.1rem;text-align:center}
+  .stat-num{font-family:'Syne',sans-serif;font-weight:800;font-size:2rem;color:var(--gold)}
+  .stat-label{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin-top:.25rem}
+  .strategy-box{background:rgba(255,215,0,0.04);border:1px solid rgba(255,215,0,0.2);border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.5rem}
+  .strategy-box h4{font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;color:var(--gold);margin-bottom:.6rem}
+  .strategy-box p{font-size:.88rem;color:var(--dim);line-height:1.7}
+  table{width:100%;border-collapse:collapse;font-size:.84rem}
+  th{background:var(--surface2);color:var(--dim);font-family:'Syne',sans-serif;font-weight:600;font-size:10px;text-transform:uppercase;letter-spacing:.06em;padding:.7rem .75rem;text-align:left;border-bottom:1px solid var(--border)}
+  td{padding:.75rem .75rem;border-bottom:1px solid var(--border);color:var(--text);vertical-align:top}
+  tr:hover td{background:rgba(255,255,255,0.02)}
+  .score{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:99px;font-family:'Syne',sans-serif}
+  .score-alto{background:rgba(46,204,113,0.12);color:var(--green)}
+  .score-medio{background:rgba(255,215,0,0.12);color:var(--gold)}
+  .phone{color:var(--gold);text-decoration:none;font-weight:500}
+  .phone:hover{text-decoration:underline}
+  .prospect-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.25rem;margin-bottom:1rem}
+  .prospect-card h4{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--gold);margin-bottom:.75rem}
+  .prospect-detail{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem}
+  .detail-item label{font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:2px}
+  .detail-item span{font-size:.88rem;color:var(--text)}
+  .mensaje-box{background:rgba(46,204,113,0.05);border:1px solid rgba(46,204,113,0.2);border-radius:10px;padding:1rem 1.25rem;margin-top:.75rem}
+  .mensaje-box h5{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
+  .mensaje-box p{font-size:.85rem;color:var(--text);line-height:1.7;white-space:pre-line}
+  .copy-btn{font-size:11px;padding:4px 12px;border-radius:99px;border:1px solid rgba(46,204,113,0.3);background:transparent;color:var(--green);cursor:pointer;margin-top:.5rem;float:right}
+  .copy-btn:hover{background:rgba(46,204,113,0.1)}
+  .clave-box{background:var(--surface2);border-radius:10px;padding:1rem 1.25rem;margin-top:1rem}
+  .clave-box h5{font-family:'Syne',sans-serif;font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem}
+  .clave-list{list-style:none;display:flex;flex-direction:column;gap:.3rem}
+  .clave-list li{font-size:.83rem;color:var(--dim);padding-left:14px;position:relative}
+  .clave-list li::before{content:'→';position:absolute;left:0;color:var(--gold)}
+  .conclusion{background:linear-gradient(135deg,rgba(255,215,0,0.05),rgba(255,215,0,0.02));border:1px solid rgba(255,215,0,0.18);border-radius:16px;padding:2rem;text-align:center;margin-top:1rem}
+
+  .crm-toolbar{display:flex;gap:.75rem;flex-wrap:wrap;margin:1rem 0}
+  .crm-toolbar input,.crm-toolbar select,.crm-toolbar button{background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:.65rem .75rem;font-family:'DM Sans',sans-serif;font-size:.82rem}
+  .crm-toolbar button{cursor:pointer;color:var(--gold);font-weight:700}
+  .crm-toolbar button:hover{background:rgba(255,215,0,0.08)}
+  .track-field{width:100%;min-width:120px;background:#0b1833;border:1px solid rgba(255,215,0,0.18);border-radius:8px;color:var(--text);padding:.45rem;font-size:.78rem;font-family:'DM Sans',sans-serif}
+  .track-notes{min-width:180px;min-height:38px;resize:vertical}
+  .estado-pendiente{color:var(--gold)}
+  .estado-contactado{color:#7cc7ff}
+  .estado-cita{color:var(--green)}
+  .estado-cerrado{color:var(--green);font-weight:700}
+  .estado-nointeresa{color:var(--red)}
+
+  @media(max-width:600px){.prospect-detail{grid-template-columns:1fr}th,td{padding:.5rem .5rem}table{font-size:.76rem}}
+
+  /* BLOQUEO POR CONTRASEÑA */
+  .auth-overlay{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#060e1f,#0a1833);display:flex;align-items:center;justify-content:center;padding:1.5rem}
+  .auth-box{width:min(420px,100%);background:#0f1f3d;border:1px solid rgba(255,215,0,0.22);border-radius:18px;padding:2rem;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .auth-box h2{font-family:'Syne',sans-serif;color:#ffd700;font-size:1.35rem;margin-bottom:.5rem}
+  .auth-box p{color:#8a94aa;font-size:.9rem;margin-bottom:1rem}
+  .auth-box input{width:100%;background:#060e1f;border:1px solid rgba(255,215,0,0.22);border-radius:12px;color:#e8eaf0;padding:.85rem;font-size:1rem;margin-bottom:.75rem;text-align:center}
+  .auth-box button{width:100%;border:0;border-radius:12px;background:#ffd700;color:#060e1f;font-weight:800;padding:.85rem;cursor:pointer;font-family:'Syne',sans-serif}
+  .auth-error{color:#e03d3d;font-size:.82rem;min-height:1.2rem;margin-top:.6rem}
+  body.locked > :not(#authOverlay){display:none!important}
+</style>
+</head>
+<body class="locked">
+
+<div id="authOverlay" class="auth-overlay">
+  <div class="auth-box">
+    <h2>🔐 Acceso privado</h2>
+    <p>Sistema interno de seguimiento · Fabián Morales</p>
+    <input id="authPassword" type="password" placeholder="Introduce la contraseña" autocomplete="current-password">
+    <button type="button" onclick="checkPassword()">Entrar</button>
+    <div id="authError" class="auth-error"></div>
+  </div>
+</div>
+
+<script>
+const ACCESS_PASSWORD = "fm2026";
+const AUTH_KEY = "crmFabianAccesoAutorizado";
+
+function unlockPage(){
+  document.body.classList.remove('locked');
+  const overlay = document.getElementById('authOverlay');
+  if(overlay) overlay.remove();
+}
+
+function checkPassword(){
+  const input = document.getElementById('authPassword');
+  const error = document.getElementById('authError');
+  if(input && input.value === ACCESS_PASSWORD){
+    sessionStorage.setItem(AUTH_KEY, 'true');
+    unlockPage();
+  }else{
+    if(error) error.textContent = 'Contraseña incorrecta';
+    if(input){ input.value = ''; input.focus(); }
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  if(sessionStorage.getItem(AUTH_KEY) === 'true'){
+    unlockPage();
+    return;
+  }
+  const input = document.getElementById('authPassword');
+  if(input){
+    input.focus();
+    input.addEventListener('keydown', (e) => {
+      if(e.key === 'Enter') checkPassword();
+    });
+  }
+});
+</script>
+
+<nav>
+  <span class="logo">🎯 Prospección · Seguros Zaragoza</span>
+  <a href="#estrategia">Estrategia</a>
+  <a href="#lista">Lista</a>
+  <a href="#seguimiento">Seguimiento</a>
+  <a href="#top5">Top 5</a>
+  <a href="#mensajes">Mensajes</a>
+  <a href="#accion">Acción</a>
+</nav>
+
+<div class="header">
+  <div class="header-tag">PROSPECCIÓN · ADMINISTRADORES DE FINCAS · ZARAGOZA</div>
+  <h1>Administradores de Fincas<br><span>Tu canal de 10x clientes</span></h1>
+  <p>Fuente: Colegio Oficial de Administradores de Fincas de Aragón · Abril 2026</p>
+</div>
+
+<div class="container">
+
+<section id="estrategia">
+  <div class="section-title"><div class="icon">🎯</div>Por qué este canal es el más potente</div>
+  <div class="stats-grid">
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label">Llamada al administrador</div></div>
+    <div class="stat"><div class="stat-num">20-50</div><div class="stat-label">Comunidades que gestiona</div></div>
+    <div class="stat"><div class="stat-num">100+</div><div class="stat-label">Propietarios con acceso</div></div>
+    <div class="stat"><div class="stat-num">0€</div><div class="stat-label">Coste de captación</div></div>
+  </div>
+  <div class="strategy-box">
+    <h4>🧠 La lógica del canal</h4>
+    <p>Un administrador de fincas gestiona entre 20 y 50 comunidades de propietarios. Cada comunidad tiene entre 10 y 100 propietarios. Un solo acuerdo de colaboración con un administrador te da acceso directo a cientos de potenciales clientes que ya confían en él.<br><br>Tu propuesta no es venderle un seguro a él. Es ofrecerle valor añadido para sus clientes: "Puedo revisar gratis el seguro de comunidad de tus fincas y el seguro de hogar de tus propietarios. Si encuentro algo que mejorar, lo propongo. Si está bien, te lo confirmo por escrito. Tú das un servicio extra sin coste."</p>
+  </div>
+  <div class="strategy-box">
+    <h4>🤝 Qué le ofreces al administrador</h4>
+    <p>
+      → Revisión gratuita del seguro de comunidad de sus fincas<br>
+      → Asesoramiento a sus propietarios sobre hogar, decesos y ahorro<br>
+      → Comisión por cada póliza que se contrate a través suyo (consulta condiciones con Ocaso)<br>
+      → Se convierte en el administrador que "va más allá" para sus clientes<br>
+      → Tú le traes valor, él te trae clientes — win-win total
+    </p>
+  </div>
+</section>
+
+<section id="lista">
+  <div class="section-title"><div class="icon">📋</div>Lista de administradores — Zaragoza capital</div>
+  <p style="color:var(--dim);font-size:.85rem;margin-bottom:1rem">Fuente oficial: Colegio de Administradores de Fincas de Aragón · cafaragon.com · Solo administradores ejercientes en Zaragoza capital</p>
+  
+  <div id="seguimiento" class="crm-toolbar">
+    <input id="crmSearch" type="search" placeholder="Buscar administrador, dirección o teléfono..." oninput="filtrarCRM()">
+    <select id="crmFilter" onchange="filtrarCRM()">
+      <option value="">Todos los estados</option>
+      <option value="Pendiente">Pendiente</option>
+      <option value="Contactado">Contactado</option>
+      <option value="Cita">Cita</option>
+      <option value="Cerrado">Cerrado</option>
+      <option value="No interesa">No interesa</option>
+    </select>
+    <button type="button" onclick="exportarCSV()">Exportar seguimiento CSV</button>
+    <button type="button" onclick="if(confirm('¿Borrar todo el seguimiento guardado en este navegador?')){localStorage.removeItem('crmAdministradoresZaragoza');location.reload()}">Borrar seguimiento</button>
+  </div>
+
+  <div style="overflow-x:auto">
+  <table id="crmTable">
+    <thead><tr><th>#</th><th>Nombre</th><th>Dirección</th><th>Teléfono</th><th>Oportunidad</th><th>Estado</th><th>Último contacto</th><th>Próxima acción</th><th>Notas</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><strong>Carlos Abadias Nicolas</strong></td><td>C/ Parque, 21, Local · 50007</td><td><a class="phone" href="tel:976255802">976-255802</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="1" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="1" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="1" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="1" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>2</td><td><strong>Ignacio Vicente Alba Biel</strong></td><td>C/ Coso, 51, Piso 2 · 50001</td><td><a class="phone" href="tel:976336146">976-336146</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="2" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="2" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="2" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="2" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>3</td><td><strong>Rosa-Maria Aldea Cantin</strong></td><td>C/ Padre Consolación, 4 Local · 50003</td><td><a class="phone" href="tel:976446577">976-446577</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="3" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="3" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="3" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="3" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>4</td><td><strong>Raquel Alonso Aldea</strong></td><td>Pº Independencia, 22, 7ª · 50004</td><td><a class="phone" href="tel:627263387">627-263387</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="4" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="4" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="4" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="4" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>5</td><td><strong>Cristina Alonso Segovia</strong></td><td>Urb. Maitena, 28 · 50011</td><td><a class="phone" href="tel:976783026">976-783026</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="5" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="5" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="5" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="5" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>6</td><td><strong>Antonio-Manuel Amador Fernandez</strong></td><td>C/ Santander, 36, Local 3 · 50001</td><td><a class="phone" href="tel:976319193">976-319193</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="6" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="6" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="6" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="6" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>7</td><td><strong>Ricardo Anson Aliaga</strong></td><td>Coso, 56, 7º Izda · 50001</td><td><a class="phone" href="tel:976238402">976-238402</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="7" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="7" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="7" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="7" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>8</td><td><strong>Beatriz Antin Berga</strong></td><td>Isaac Peral, 1 Dpdo, 1º F · 50001</td><td><a class="phone" href="tel:976218821">976-218821</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="8" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="8" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="8" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="8" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>9</td><td><strong>Ana-Cristina Antoran Enciso</strong></td><td>C/ Cañizar del Olivar, 1, Local · 50017</td><td><a class="phone" href="tel:976296745">976-296745</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="9" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="9" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="9" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="9" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>10</td><td><strong>David Aparici Melic</strong></td><td>C/ Monasterio de Samos, 39-41 · 50013</td><td><a class="phone" href="tel:976480290">976-480290</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="10" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="10" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="10" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="10" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>11</td><td><strong>Enrique Aranda Aban</strong></td><td>Avda. Puente del Pilar, 33 · 50014</td><td><a class="phone" href="tel:976292612">976-292612</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="11" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="11" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="11" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="11" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>12</td><td><strong>Jose-Manuel Aranda Carrascosa</strong></td><td>Conde de Aranda, 126, Entlo. Izda · 50003</td><td><a class="phone" href="tel:976283270">976-283270</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="12" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="12" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="12" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="12" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>13</td><td><strong>Victor Arandia Gregorio</strong></td><td>C/ Laguna de Rins, 10, Ppal. Izda · 50005</td><td><a class="phone" href="tel:976236633">976-236633</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="13" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="13" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="13" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="13" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>14</td><td><strong>Luis Bartolomé Arranz Durán</strong></td><td>C/ Coso, 92 · 50001</td><td><a class="phone" href="tel:976917040">976-917040</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="14" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="14" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="14" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="14" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>15</td><td><strong>Natalia Ayuso Escuer</strong></td><td>C/ Ciudadela, 16, 4º D · 50017</td><td><a class="phone" href="tel:976322354">976-322354</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="15" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="15" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="15" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="15" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>16</td><td><strong>Ana-Isabel Aznar Perez</strong></td><td>Paseo Calanda, 27, Local · 50010</td><td><a class="phone" href="tel:976346770">976-346770</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="16" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="16" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="16" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="16" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>17</td><td><strong>Silvia Aguilar Martin</strong></td><td>Av. La Sagrada, 2, Local · La Muela</td><td><a class="phone" href="tel:976149430">976-149430</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="17" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="17" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="17" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="17" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>18</td><td><strong>Daniel Alonso Gonzalez</strong></td><td>C/ El Parque, 21, Local · 50007</td><td><a class="phone" href="tel:976255802">976-255802</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="18" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="18" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="18" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="18" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>19</td><td><strong>Silvia Alvarez Aldea</strong></td><td>C/ Padre Consolación, 4, Local · 50003</td><td><a class="phone" href="tel:976446577">976-446577</a></td><td><span class="score score-medio">Media</span></td><td><select class="track-field crm-estado" data-id="19" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="19" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="19" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="19" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+      <tr><td>20</td><td><strong>Juan-Carlos Aranda Carrascosa</strong></td><td>Conde de Aranda, 126, Entlo. Drch · 50003</td><td><a class="phone" href="tel:976283277">976-283277</a></td><td><span class="score score-alto">⭐ Alta</span></td><td><select class="track-field crm-estado" data-id="20" data-field="estado" onchange="guardarCRM();filtrarCRM()"><option>Pendiente</option><option>Contactado</option><option>Cita</option><option>Cerrado</option><option>No interesa</option></select></td><td><input class="track-field" type="date" data-id="20" data-field="ultimo" onchange="guardarCRM()"></td><td><input class="track-field" type="date" data-id="20" data-field="proxima" onchange="guardarCRM()"></td><td><textarea class="track-field track-notes" data-id="20" data-field="notas" placeholder="Notas..." oninput="guardarCRM()"></textarea></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="color:var(--dim);font-size:.78rem;margin-top:.75rem">📌 Lista completa disponible en cafaragon.com/listado-de-administradores · Hay más de 100 administradores colegiados en Aragón</p>
+</section>
+
+<section id="top5">
+  <div class="section-title"><div class="icon">⭐</div>Top 5 — Empieza por estos</div>
+
+  <div class="prospect-card">
+    <h4>🥇 Carlos Abadias Nicolas · Despacho múltiple C/ Parque 21</h4>
+    <div class="prospect-detail">
+      <div class="detail-item"><label>Teléfono</label><span><a class="phone" href="tel:976255802">976-255802</a></span></div>
+      <div class="detail-item"><label>Dirección</label><span>C/ Parque, 21, Local · 50007 Zaragoza</span></div>
+      <div class="detail-item"><label>Por qué primero</label><span>En su mismo número comparten despacho 3 administradores distintos — una sola visita, 3 contactos</span></div>
+      <div class="detail-item"><label>Productos clave</label><span>Seguro de comunidades, hogar propietarios</span></div>
+    </div>
+    <div class="clave-box">
+      <h5>Claves para la llamada</h5>
+      <ul class="clave-list">
+        <li>Menciona que puedes revisar los seguros de comunidad de sus fincas gratuitamente</li>
+        <li>Tres administradores comparten ese local — pide hablar con todos</li>
+        <li>Propón una reunión de 20 minutos en su despacho</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>🥈 Enrique Aranda Aban · Zona Puente del Pilar</h4>
+    <div class="prospect-detail">
+      <div class="detail-item"><label>Teléfono</label><span><a class="phone" href="tel:976292612">976-292612</a></span></div>
+      <div class="detail-item"><label>Dirección</label><span>Avda. Puente del Pilar, 33 · 50014</span></div>
+      <div class="detail-item"><label>Por qué</label><span>Zona residencial con muchas comunidades de propietarios — perfil ideal para decesos y hogar</span></div>
+      <div class="detail-item"><label>Productos clave</label><span>Hogar, decesos, ahorro</span></div>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>🥉 Jose-Manuel Aranda Carrascosa · Conde de Aranda</h4>
+    <div class="prospect-detail">
+      <div class="detail-item"><label>Teléfono</label><span><a class="phone" href="tel:976283270">976-283270</a></span></div>
+      <div class="detail-item"><label>Dirección</label><span>Conde de Aranda, 126, Entlo. Izda · 50003</span></div>
+      <div class="detail-item"><label>Por qué</label><span>Zona céntrica con alto valor de inmuebles — propietarios con capacidad económica para ahorro</span></div>
+      <div class="detail-item"><label>Productos clave</label><span>Ahorro, hogar premium, decesos</span></div>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>4º Antonio-Manuel Amador Fernandez · Parque Roma</h4>
+    <div class="prospect-detail">
+      <div class="detail-item"><label>Teléfono</label><span><a class="phone" href="tel:976319193">976-319193</a></span></div>
+      <div class="detail-item"><label>Dirección</label><span>C/ Santander, 36, Pasaje Comercial Parque Roma, Local 3</span></div>
+      <div class="detail-item"><label>Por qué</label><span>Pasaje comercial en zona residencial consolidada — fácil acceso y buen perfil de propietarios</span></div>
+      <div class="detail-item"><label>Productos clave</label><span>Hogar, decesos, impagos alquiler</span></div>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>5º Rosa-Maria Aldea Cantin · Zona Universidad</h4>
+    <div class="prospect-detail">
+      <div class="detail-item"><label>Teléfono</label><span><a class="phone" href="tel:976446577">976-446577</a></span></div>
+      <div class="detail-item"><label>Dirección</label><span>C/ Padre Consolación, 4, Local · 50003</span></div>
+      <div class="detail-item"><label>Por qué</label><span>Zona universitaria con muchos pisos en alquiler — ideal para seguro de impagos</span></div>
+      <div class="detail-item"><label>Productos clave</label><span>Impagos alquiler, hogar propietario</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="mensajes">
+  <div class="section-title"><div class="icon">💬</div>Mensajes de contacto — listos para usar</div>
+
+  <div class="prospect-card">
+    <h4>📞 Script llamada fría — Administrador de fincas</h4>
+    <div class="mensaje-box">
+      <h5>Guion de llamada (máx. 60 segundos)</h5>
+      <p>"Buenos días, ¿hablo con [nombre]? Soy Fabián Morales, asesor de seguros en Zaragoza.
+
+Le llamo porque trabajo con varios administradores de fincas aquí en Zaragoza y les ofrezco un servicio que suele interesarles: reviso gratuitamente el seguro de comunidad de sus fincas y si detecto algo que se puede mejorar — cobertura, precio, condiciones — se lo indico sin compromiso.
+
+También puedo ofrecer revisión gratuita a los propietarios de sus comunidades sobre sus seguros de hogar o decesos. No tienen que cambiar nada si no quieren, es solo información.
+
+¿Tendría 20 minutos esta semana para que le explique cómo funciona?"</p>
+      <button class="copy-btn" onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText)">Copiar</button>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>📱 WhatsApp — Primera toma de contacto</h4>
+    <div class="mensaje-box">
+      <h5>Mensaje WhatsApp</h5>
+      <p>"Hola [nombre], soy Fabián Morales, asesor de seguros en Zaragoza.
+
+Le escribo porque ofrezco a administradores de fincas un servicio gratuito: revisión del seguro de comunidad de sus fincas y asesoramiento a sus propietarios sobre hogar y decesos.
+
+Sin compromiso de contratación. Si está bien, se lo confirmo. Si se puede mejorar, se lo propongo.
+
+¿Le parece bien que hablemos 20 minutos esta semana?"</p>
+      <button class="copy-btn" onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText)">Copiar</button>
+    </div>
+  </div>
+
+  <div class="prospect-card">
+    <h4>✉️ Email — Presentación formal</h4>
+    <div class="mensaje-box">
+      <h5>Asunto: Revisión gratuita seguros de comunidad — Fabián Morales, asesor en Zaragoza</h5>
+      <p>"Estimado/a [nombre]:
+
+Me dirijo a usted porque trabajo como asesor de seguros en Zaragoza y colaboro habitualmente con administradores de fincas ofreciendo un servicio que les permite dar valor añadido a sus clientes sin coste.
+
+En concreto, ofrezco:
+- Revisión gratuita del seguro de comunidad de las fincas que gestiona
+- Asesoramiento gratuito a propietarios sobre seguros de hogar, decesos y ahorro
+- Informe escrito con los resultados de la revisión
+
+No hay obligación de contratar nada. Si el seguro está correcto, se lo confirmo por escrito. Si hay margen de mejora, se lo propongo.
+
+¿Tendría disponibilidad para una reunión breve esta semana o la próxima?
+
+Quedo a su disposición.
+
+Fabián Morales
+Asesor de Seguros · Zaragoza
+643 09 67 67
+fabianteasegura.com"</p>
+      <button class="copy-btn" onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText)">Copiar</button>
+    </div>
+  </div>
+</section>
+
+<section id="accion">
+  <div class="section-title"><div class="icon">⚡</div>Plan de acción — Esta semana</div>
+  <div class="conclusion">
+    <div style="font-size:2rem;margin-bottom:.75rem">🎯</div>
+    <h3 style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.15rem;color:var(--gold);margin-bottom:.6rem">5 llamadas esta semana. Solo 5.</h3>
+    <p style="color:var(--dim);max-width:560px;margin:0 auto .75rem;font-size:.88rem;line-height:1.7">No intentes contactar a todos. Empieza por el despacho de C/ Parque 21 donde hay 3 administradores en el mismo local. Luego los 4 siguientes del top 5. Con que uno de los 5 diga sí, tienes acceso a decenas de propietarios.</p>
+    <p style="color:var(--text);font-family:'Syne',sans-serif;font-weight:700;font-size:.85rem">Lunes → Carlos Abadias · Martes → Enrique Aranda · Miércoles → Jose-Manuel Aranda · Jueves → Antonio Amador · Viernes → Rosa-Maria Aldea</p>
+  </div>
+  <div style="margin-top:1rem;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);border-radius:12px">
+    <p style="font-family:'Syne',sans-serif;font-weight:700;font-size:.85rem;color:var(--gold);margin-bottom:.5rem">📌 Recurso clave</p>
+    <p style="font-size:.85rem;color:var(--dim)">Lista completa de administradores: <strong style="color:#fff">cafaragon.com/listado-de-administradores</strong><br>Teléfono del Colegio si necesitas información adicional: <strong style="color:#fff">976 21 73 74</strong></p>
+  </div>
+</section>
+
+</div>
+
+<div style="text-align:center;padding:1.5rem;color:var(--dim);font-size:.75rem;border-top:1px solid var(--border)">
+  Prospección · Administradores de Fincas Zaragoza · Fabián Morales · Abril 2026
+</div>
+
+
+<script>
+const CRM_KEY = 'crmAdministradoresZaragoza';
+
+function guardarCRM(){
+  const data = {};
+  document.querySelectorAll('[data-id][data-field]').forEach(el => {
+    const id = el.dataset.id;
+    const field = el.dataset.field;
+    if(!data[id]) data[id] = {};
+    data[id][field] = el.value;
+  });
+  localStorage.setItem(CRM_KEY, JSON.stringify(data));
+}
+
+function cargarCRM(){
+  const raw = localStorage.getItem(CRM_KEY);
+  if(!raw) return;
+  try{
+    const data = JSON.parse(raw);
+    Object.keys(data).forEach(id => {
+      Object.keys(data[id]).forEach(field => {
+        const el = document.querySelector(`[data-id="${id}"][data-field="${field}"]`);
+        if(el) el.value = data[id][field];
+      });
+    });
+  }catch(e){}
+}
+
+function filtrarCRM(){
+  const q = (document.getElementById('crmSearch')?.value || '').toLowerCase();
+  const estado = document.getElementById('crmFilter')?.value || '';
+  document.querySelectorAll('#crmTable tbody tr').forEach(row => {
+    const text = row.innerText.toLowerCase();
+    const rowEstado = row.querySelector('.crm-estado')?.value || 'Pendiente';
+    const matchSearch = !q || text.includes(q);
+    const matchEstado = !estado || rowEstado === estado;
+    row.style.display = (matchSearch && matchEstado) ? '' : 'none';
+  });
+}
+
+function exportarCSV(){
+  const rows = [['Nº','Nombre','Dirección','Teléfono','Oportunidad','Estado','Último contacto','Próxima acción','Notas']];
+  document.querySelectorAll('#crmTable tbody tr').forEach(row => {
+    const tds = row.querySelectorAll('td');
+    const estado = row.querySelector('[data-field="estado"]')?.value || '';
+    const ultimo = row.querySelector('[data-field="ultimo"]')?.value || '';
+    const proxima = row.querySelector('[data-field="proxima"]')?.value || '';
+    const notas = row.querySelector('[data-field="notas"]')?.value || '';
+    rows.push([
+      tds[0]?.innerText.trim() || '',
+      tds[1]?.innerText.trim() || '',
+      tds[2]?.innerText.trim() || '',
+      tds[3]?.innerText.trim() || '',
+      tds[4]?.innerText.trim() || '',
+      estado, ultimo, proxima, notas
+    ]);
+  });
+  const csv = rows.map(r => r.map(v => '"' + String(v).replaceAll('"','""') + '"').join(',')).join('\n');
+  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'seguimiento-administradores-zaragoza.csv';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  cargarCRM();
+  filtrarCRM();
+});
+</script>
+
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    btn.textContent = '✓ Copiado';
+    setTimeout(() => btn.textContent = 'Copiar', 2000);
+  });
+});
+</script>
+</body>
+</html>
